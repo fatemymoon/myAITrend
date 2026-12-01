@@ -84,3 +84,4 @@
 {"started_at": "2026-11-29T21:02:03+00:00", "finished_at": "2026-11-29T21:03:27+00:00", "fetched": 3330, "inserted": 6, "failed_sources": [{"source": "hn_ai", "error": "ValueError: hn_ai: 파싱된 항목이 0건"}]}
 {"started_at": "2026-11-30T02:48:02+00:00", "finished_at": "2026-11-30T02:49:21+00:00", "fetched": 3330, "inserted": 18, "failed_sources": [{"source": "hn_ai", "error": "HTTPStatusError: Server error '502 Bad Gateway' for url 'https://hnrss.org/frontpage?q=AI+OR+LLM+OR+Claude'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"}]}
 {"started_at": "2026-11-30T12:35:50+00:00", "finished_at": "2026-11-30T12:37:18+00:00", "fetched": 3330, "inserted": 43, "failed_sources": []}
+{"started_at": "2026-12-01T03:21:01+00:00", "finished_at": "2026-12-01T03:22:21+00:00", "fetched": 3339, "inserted": 40, "failed_sources": []}
